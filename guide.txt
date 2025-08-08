@@ -1,0 +1,7 @@
+1. create server and client folder
+
+2. Install all backend packages bcrypt,cloudinary(to save files),cookie-parser(to save cookies from cx request),
+cors(cross platform), dotenv, jsonwebtoken,
+mongoose, multer, nodemon.
+
+3. create .gitignore file to not upload certain modules u do not want to push
